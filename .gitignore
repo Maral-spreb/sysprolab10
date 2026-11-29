@@ -1,0 +1,6 @@
+db.sqlite3
+**/local.properties
+student_app/build/
+__pycache__/
+*.py[cod]
+.venv/
